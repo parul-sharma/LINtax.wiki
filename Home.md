@@ -1,6 +1,6 @@
 # Using LIN-taxonomy for Metagenomics classification
 
-This tool creates LIN (Life identification number) based taxonomy for files for any given list of input genomes. Instead of traditional ranks, LIN-taxonomy is based on 20 thresholds/ranks of average nucleotide identity (ANI). These thresholds of similarity ranges from 70%-99.999%. The current default implementation of LIN thresholds are outlined below:
+This tool creates LIN (Life identification number) based taxonomy files for any given list of input genomes. Instead of traditional ranks, LIN-taxonomy is based on 20 thresholds/ranks of average nucleotide identity (ANI). These thresholds of similarity ranges from 70%-99.999%. The current default implementation of LIN thresholds are outlined below:
 
 
 <img width="1122" alt="Screen Shot 2023-06-07 at 1 35 31 PM" src="https://github.com/parul-sharma/LIN-kraken2/assets/16189622/b604552b-86eb-4597-a5d2-09bdcf6f0274">
